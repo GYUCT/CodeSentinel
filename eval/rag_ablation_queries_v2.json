@@ -1,0 +1,182 @@
+[
+  {
+    "query_id": "M7-01",
+    "category": "exact_and_near_code",
+    "query": "QD-STREAM-4092 和订单转发失败有什么关系？",
+    "expected_doc_id": "qd_redis_stream_4092"
+  },
+  {
+    "query_id": "M7-02",
+    "category": "exact_and_near_code",
+    "query": "同一个消费组最近一直报 QD-STREAM-4093，要看哪些读数？",
+    "expected_doc_id": "qd_redis_stream_4093"
+  },
+  {
+    "query_id": "M7-03",
+    "category": "exact_and_near_code",
+    "query": "MYSQL_DEADLOCK_1213，两个请求写的是不同的券，为什么也会互相等？",
+    "expected_doc_id": "mysql_deadlock_1213"
+  },
+  {
+    "query_id": "M7-04",
+    "category": "exact_and_near_code",
+    "query": "发订单事件时抛 RemotingTooMuchRequestException，能断定消息没发出去吗？",
+    "expected_doc_id": "mq_send_timeout_3002"
+  },
+  {
+    "query_id": "M7-05",
+    "category": "exact_and_near_code",
+    "query": "PostgreSQL 返回 55P03，怎么找出挡住这次请求的会话？",
+    "expected_doc_id": "pg_mvcc_lock_wait"
+  },
+  {
+    "query_id": "M7-06",
+    "category": "exact_and_near_code",
+    "query": "SLOW_SQL_HIDDEN 的日志里有 Using filesort，要加什么索引？",
+    "expected_doc_id": "mysql_slow_sql_index"
+  },
+  {
+    "query_id": "M7-07",
+    "category": "exact_and_near_code",
+    "query": "LUA_SCRIPT_BUSY_5001 之后别的请求也收不到正常响应了",
+    "expected_doc_id": "lua_script_busy_5001"
+  },
+  {
+    "query_id": "M7-08",
+    "category": "exact_and_near_code",
+    "query": "监控说 TX_LOCK_ORDER_RACE，应该先检查哪段调用顺序？",
+    "expected_doc_id": "spring_tx_lock_order"
+  },
+  {
+    "query_id": "M7-09",
+    "category": "exact_and_near_code",
+    "query": "MQ_DLQ_DUP_CONSUME 再投一次会不会多扣一份库存？",
+    "expected_doc_id": "rocketmq_dlq_idempotency"
+  },
+  {
+    "query_id": "M7-10",
+    "category": "exact_and_near_code",
+    "query": "HIKARI_POOL_EXHAUSTED 和数据库主动断开空闲会话怎么区分？",
+    "expected_doc_id": "hikari_pool_exhausted"
+  },
+  {
+    "query_id": "M7-11",
+    "category": "colloquial_semantic",
+    "query": "抢券人一多就扣成负数，明明加了分布式锁，上一笔还没落库下一笔怎么就进来了？",
+    "expected_doc_id": "spring_tx_lock_order"
+  },
+  {
+    "query_id": "M7-12",
+    "category": "colloquial_semantic",
+    "query": "列表开头几屏秒出，翻到几百页以后每往后翻一次都更卡，怎么回事？",
+    "expected_doc_id": "mysql_deep_pagination"
+  },
+  {
+    "query_id": "M7-13",
+    "category": "colloquial_semantic",
+    "query": "方法里调同一个类的另一个带事务的方法，后面抛了运行时异常，前面写进去的还在。",
+    "expected_doc_id": "spring_self_invocation"
+  },
+  {
+    "query_id": "M7-14",
+    "category": "colloquial_semantic",
+    "query": "写完第一张表读文件失败了，方法签名上声明了要往外抛这个错，为什么那条记录还存着？",
+    "expected_doc_id": "spring_checked_ex_no_rollback"
+  },
+  {
+    "query_id": "M7-15",
+    "category": "colloquial_semantic",
+    "query": "那张最火的券每到整点就查不到几秒，这时所有人都绕过去问数据库，怎么让一个人去取就够了？",
+    "expected_doc_id": "redis_cache_breakdown"
+  },
+  {
+    "query_id": "M7-16",
+    "category": "colloquial_semantic",
+    "query": "导出全部会员名单时，连旁边查一个小值的请求都要干等，导完马上恢复。",
+    "expected_doc_id": "redis_bigkey_timeout"
+  },
+  {
+    "query_id": "M7-17",
+    "category": "colloquial_semantic",
+    "query": "程序像冻住一样停了半分钟，醒来发现别人已经拿到我手上的锁，我还没干完呢。",
+    "expected_doc_id": "redisson_watchdog_expire"
+  },
+  {
+    "query_id": "M7-18",
+    "category": "colloquial_semantic",
+    "query": "后台活儿交得快做得慢，工人数量始终没变，等着干的活把内存撑爆了。",
+    "expected_doc_id": "jvm_thread_pool_oom"
+  },
+  {
+    "query_id": "M7-19",
+    "category": "colloquial_semantic",
+    "query": "同一笔订单，明明先发付款再发退款，下游有时候先看到退款，别的单子谁先谁后我不关心。",
+    "expected_doc_id": "mq_order_msg_broken"
+  },
+  {
+    "query_id": "M7-20",
+    "category": "colloquial_semantic",
+    "query": "主流程失败后订单撤销了，交给另一个线程记的积分却留了下来，两边怎么没一起撤销？",
+    "expected_doc_id": "spring_async_tx_lost"
+  },
+  {
+    "query_id": "M7-21",
+    "category": "hybrid_symptom",
+    "query": "Redis Stream 消费者挂了，lag 一直涨但 pending 是 0，消息跑哪去了？",
+    "expected_doc_id": "qd_redis_stream_4093"
+  },
+  {
+    "query_id": "M7-22",
+    "category": "hybrid_symptom",
+    "query": "Redis 的 XPENDING 居高不下，转发 RocketMQ 时没等到 Broker 确认，能直接清掉吗？",
+    "expected_doc_id": "qd_redis_stream_4092"
+  },
+  {
+    "query_id": "M7-23",
+    "category": "hybrid_symptom",
+    "query": "PG 表删了大量历史数据反而扫描变慢，Index Only Scan 的 Heap Fetches 也多了。",
+    "expected_doc_id": "pg_bloat_autovacuum"
+  },
+  {
+    "query_id": "M7-24",
+    "category": "hybrid_symptom",
+    "query": "MyBatis 把手机号当 int 传，MySQL 上 varchar 列已经有索引，为什么还扫全表？",
+    "expected_doc_id": "mysql_implicit_cast"
+  },
+  {
+    "query_id": "M7-25",
+    "category": "hybrid_symptom",
+    "query": "Java 服务滚动升级时 RocketMQ 同组实例反复进出，队列归属不停换，消费速度忽高忽低。",
+    "expected_doc_id": "mq_rebalance_storm"
+  },
+  {
+    "query_id": "M7-26",
+    "category": "hybrid_symptom",
+    "query": "Spring 里用了 @Async，外层 rollback 后工作线程插的记录还在。",
+    "expected_doc_id": "spring_async_tx_lost"
+  },
+  {
+    "query_id": "M7-27",
+    "category": "hybrid_symptom",
+    "query": "Redis 执行库存 EVALSHA 时其他客户端收到 BUSY，超时能保证预扣被撤销吗？",
+    "expected_doc_id": "lua_script_busy_5001"
+  },
+  {
+    "query_id": "M7-28",
+    "category": "hybrid_symptom",
+    "query": "MySQL 按时间和 id 排好序了，LIMIT 500000,20 只要二十行，为什么磁盘读这么多？",
+    "expected_doc_id": "mysql_deep_pagination"
+  },
+  {
+    "query_id": "M7-29",
+    "category": "hybrid_symptom",
+    "query": "Full GC 期间 Redisson 没有续上 TTL，恢复后两个 JVM 同时进了临界区。",
+    "expected_doc_id": "redisson_watchdog_expire"
+  },
+  {
+    "query_id": "M7-30",
+    "category": "hybrid_symptom",
+    "query": "RocketMQ 同一订单的两条事件分到了不同 MessageQueue，换成顺序监听器能保证先后吗？",
+    "expected_doc_id": "mq_order_msg_broken"
+  }
+]

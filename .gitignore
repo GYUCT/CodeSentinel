@@ -1,0 +1,34 @@
+# 本机配置与凭据；仅允许公开模板进入版本控制
+.env
+.env.*
+!.env.example
+
+# Python 虚拟环境、字节码与测试缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# 运行输出、对话归档与工作流日志
+.runtime_data/
+.task_outputs/
+.transcripts/
+.journals/
+
+# 本地构建与安装元数据
+*.egg-info/
+build/
+dist/
+
+# 本地评测产物、凭据和编辑器配置
+/eval/reports/
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.idea/
+.vscode/

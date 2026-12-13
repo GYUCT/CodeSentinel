@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codesentinel"
+version = "0.1.0"
+description = "CodeSentinel 后端审计与诊断智能体基础设施"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic>=2.6",
+    "pydantic-settings",
+    "openai>=1.30",
+    "httpx",
+    "psycopg[binary,pool]>=3.1",
+    "pgvector>=0.3",
+    "redis>=5.0",
+    "pyyaml",
+    "langgraph>=0.2",
+    "langchain-core",
+    "mcp",
+    "pytest",
+    "pytest-asyncio",
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+local-embed = ["fastembed>=0.3"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"codesentinel.db" = ["schema.sql"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "offline: 无需网络、外部服务或模型下载的 M0 验证",
+    "integration: 读取 .env 并访问真实 PG、Redis 或 DeepSeek",
+]
+log_cli = true
+log_cli_level = "INFO"
+log_cli_format = "%(message)s"
+
